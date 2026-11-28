@@ -1,0 +1,23 @@
+.chapters.chapters {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+@media (max-width: 350px) {
+  .chapters.chapters {
+    gap: 3px;
+  }
+
+  .chapters button {
+    font-size: 10px;
+    padding-inline: 1px;
+  }
+
+  #app[data-chapter-six=true] #level-name {
+    font-size: 23px;
+    letter-spacing: 0;
+  }
+
+  #app[data-chapter-six=true] .move-stat span {
+    white-space: nowrap;
+  }
+}
