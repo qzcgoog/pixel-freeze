@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#142029">
+  <title>双井配重 · 像素定格</title>
+  <script type="module" crossorigin src="./assets/counterweight-CUu-Zs7r.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/dimension-completion-CpVIJ3Xh.js">
+  <link rel="modulepreload" crossorigin href="./assets/style-D7YVSw_i.js">
+  <link rel="stylesheet" crossorigin href="./assets/style-Cr27vEia.css">
+  <link rel="stylesheet" crossorigin href="./assets/counterweight-DuwVkyUH.css">
+</head>
+<body>
+  <main class="stage">
+    <header class="stage-header">
+      <div>
+        <div class="brand">
+          <span class="pixel-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>像素定格<small lang="en">PIXEL FREEZE</small></span>
+        </div>
+        <p class="chapter">立体棋庭</p>
+        <h1>双井配重</h1>
+      </div>
+      <div class="stats"><span><b id="moves">0</b> 步</span><span><b id="filled">0/2</b> 定格</span></div>
+    </header>
+    <div id="board" data-busy="false" role="region" aria-label="双井配重棋盘">
+      <div id="labels" aria-hidden="true"></div>
+      <div id="notice" role="status" hidden></div>
+    </div>
+    <footer class="stage-footer">
+      <div class="mechanisms">
+        <div id="lifts" class="tools" role="group" aria-label="升降机关"></div>
+        <div id="route-status" aria-live="polite"></div>
+      </div>
+      <div class="directions" role="group" aria-label="移动"></div>
+      <div class="tools actions" role="group" aria-label="棋盘工具"></div>
+      <ul class="legend" aria-label="棋格图例">
+        <li><i class="swatch-paint" aria-hidden="true"></i>颜料</li>
+        <li><i class="swatch-slot" aria-hidden="true"></i>缺口</li>
+        <li><i class="swatch-frozen" aria-hidden="true"></i>定格</li>
+      </ul>
+    </footer>
+  </main>
+</body>
+</html>
